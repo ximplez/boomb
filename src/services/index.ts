@@ -186,8 +186,8 @@ export function getBranchAll(owner: string) {
 export function getGithubToken(code: string) {
   return get('/api/oauth', {
     baseURL: import.meta.env.DEV
-      ? 'http://localhost:7006'
-      : 'https://github-oauth2-liart.vercel.app',
+      ? 'https://1252388105-l9raf8byr4.ap-shanghai.tencentscf.com'
+      : 'https://1252388105-l9raf8byr4.ap-shanghai.tencentscf.com',
     params: {
       code,
     },

@@ -6,8 +6,8 @@
 const isDev = import.meta.env.DEV
 
 export const GITHUB_CLIENT_ID = isDev
-  ? '6c3876cacce17b985c85'
-  : 'Ov23liITcTTwWgDlbMsI'
+  ? 'Ov23liUx4QT8PtsJoUBe'
+  : 'Ov23liUx4QT8PtsJoUBe'
 
 export const GITEE_CLIENT_ID = isDev
   ? 'aa5a2788213b2765a4e0262b3316b3851a0a15e8cca22167ddc0daadfab42001'
